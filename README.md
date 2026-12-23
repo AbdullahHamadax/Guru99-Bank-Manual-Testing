@@ -1,7 +1,7 @@
 # Guru99 Bank · Edit Customer
 
 **Manual functional testing by Abdallah Hamada**  
-[Download the test workbook](./Guru99-Edit-Customer.xlsx?raw=1) · [View a sample defect](#sample-defect)
+[Download the test workbook](./Abdallah_Guru99_EditCustomer.xlsx?raw=1) · [View a sample defect](#sample-defect)
 
 I tested whether a manager could update a customer record without losing valid data or saving invalid values. In 50 test cases, clicking **Submit** returned a blank page. I reopened customer records to check what the application had actually saved. In one case, a mobile number containing a letter survived a validation warning and appeared again on lookup.
 
