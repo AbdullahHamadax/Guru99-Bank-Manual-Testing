@@ -1,7 +1,7 @@
 # Guru99 Bank · Edit Customer
 
 **Manual functional testing by Abdallah Hamada**  
-[Download the test workbook](./Abdallah_Guru99_EditCustomer.xlsx?raw=1) · [View a sample defect](#sample-defect)
+[Open in Google Sheets](https://docs.google.com/spreadsheets/d/1RGbMgDkIv3KAapUQDYDKeIjtdAfcs3bNCS1JphC7cK8/edit?usp=sharing) · [Download Excel](./Abdallah_Guru99_EditCustomer.xlsx?raw=1) · [View a sample defect](#sample-defect)
 
 I tested whether a manager could update a customer record without losing valid data or saving invalid values. In 50 test cases, clicking **Submit** returned a blank page. I reopened customer records to check what the application had actually saved. In one case, a mobile number containing a letter survived a validation warning and appeared again on lookup.
 
@@ -11,16 +11,17 @@ I tested whether a manager could update a customer record without losing valid d
 
 | Test cases | Passed | Failed | Blocked | Open defects |
 | ---: | ---: | ---: | ---: | ---: |
-| 82 | 20 | 61 | 1 | 12 |
+| 82 | 9 | 72 | 1 | 13 |
 
-I grouped recurring failures into 12 defect reports and assigned severity and suggested priority separately. I rated five defects High, five Medium and two Low. These are my assessments of the demo application.
+I grouped recurring failures into 13 defect reports and assigned severity and suggested priority separately. I rated five defects High, five Medium and three Low. These are my assessments of the demo application.
 
 | Defect | Cases affected | Finding |
 | --- | ---: | --- |
 | EC-001 | 50 | Submit returned a blank page, leaving the outcome unclear. |
-| EC-002 | 24 | Invalid values remained on the customer record after a validation warning. |
+| EC-002 | 26 | Invalid values remained on the customer record after a validation warning. |
 | EC-005 | 2 | City and State accepted 25 letters, but only 20 remained on lookup in an earlier run. |
 | EC-012 | 2 | I confirmed that another customer’s email could be saved both exactly and with different capitalization. |
+| EC-013 | 1 | Customer ID accepted 10 digits despite a five-digit limit. |
 
 A single case can expose multiple defects. For example, `TC_Edit_Customer_Page_037` exposed both the blank response and the saved invalid mobile number. I counted that case once in the execution results and linked it to both defects.
 
@@ -49,6 +50,10 @@ I used Chrome to test the Guru99 Bank demo and Google Sheets to record steps, ex
 **Actual** — Reset clears the ID, but the message “Characters are not allowed” remains visible.
 
 ![Empty Customer ID field with the character validation warning still visible after Reset](./assets/reset-validation.png)
+
+## Boundary check · EC-013
+
+In `TC_Edit_Customer_Form_007`, I planned to enter six digits to check whether the field blocked the sixth. During execution I continued typing until the field displayed `1337777777`. The screenshot in **Execution** shows all ten digits before submission. I rated this Low because the evidence establishes an input restriction failure only. It does not establish that the application retrieved a customer with that ID.
 
 ## Reading the workbook
 
