@@ -1,7 +1,7 @@
 # Guru99 Bank · Edit Customer
 
 **Manual functional testing by Abdallah Hamada**  
-[Open in Google Sheets](https://docs.google.com/spreadsheets/d/1RGbMgDkIv3KAapUQDYDKeIjtdAfcs3bNCS1JphC7cK8/edit?usp=sharing) · [Download Excel](./Abdallah_Guru99_EditCustomer.xlsx?raw=1) · [View a sample defect](#sample-defect)
+[Open in Google Sheets](https://docs.google.com/spreadsheets/d/10HoPNHqzXatN7LMaudNTiB5LEbfR1Oj5tavvbjUrIM8/edit?usp=sharing) · [Download Excel](./Abdallah_Guru99_EditCustomer.xlsx?raw=1) · [View a sample defect](#sample-defect)
 
 I tested whether a manager could update a customer record without losing valid data or saving invalid values. In 50 test cases, clicking **Submit** returned a blank page. I reopened customer records to check what the application had actually saved. In one case, a mobile number containing a letter survived a validation warning and appeared again on lookup.
 
@@ -11,7 +11,9 @@ I tested whether a manager could update a customer record without losing valid d
 
 | Test cases | Passed | Failed | Blocked | Open defects |
 | ---: | ---: | ---: | ---: | ---: |
-| 82 | 9 | 72 | 1 | 13 |
+| 82 | 12 | 69 | 1 | 13 |
+
+After instructor review, I reclassified three Customer ID checks as passed (`Form_002`, `Form_008` and `Form_009`). The recorded alerts correctly blocked access to another manager’s customer, a nonexistent customer and a deleted customer. I used the existing execution evidence. EC-010 now covers eight cases where a format error appeared in the wrong location.
 
 I grouped recurring failures into 13 defect reports and assigned severity and suggested priority separately. I rated five defects High, five Medium and three Low. These are my assessments of the demo application.
 
