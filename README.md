@@ -1,11 +1,25 @@
-# Guru99 Bank · Edit Customer
+# Guru99 Bank
 
-**Manual functional testing by Abdallah Hamada**  
+**ITI work simulation · Team 2 · Manual testing by Abdallah Hamada**  
 [Open in Google Sheets](https://docs.google.com/spreadsheets/d/10HoPNHqzXatN7LMaudNTiB5LEbfR1Oj5tavvbjUrIM8/edit?usp=sharing) · [Download Excel](./Abdallah_Guru99_EditCustomer.xlsx?raw=1) · [View a sample defect](#sample-defect)
 
-I tested whether a manager could update a customer record without losing valid data or saving invalid values. In 50 test cases, clicking **Submit** returned a blank page. I reopened customer records to check what the application had actually saved. In one case, a mobile number containing a letter survived a validation warning and appeared again on lookup.
+I owned test design for **Edit Customer** in a nine-person team at the Information Technology Institute (ITI). I tested whether a manager could update a customer record without losing valid data or saving invalid values. In 50 test cases, clicking **Submit** returned a blank page. I reopened customer records to check what the application had actually saved. In one case, a mobile number containing a letter survived a validation warning and appeared again on lookup.
 
 <img src="./assets/guru99-bank.png" alt="Guru99 Bank demo login page" width="640">
+
+## My role and team documents
+
+- **Requirements clarification.** I raised 12 questions (SIQs) about Edit Customer and contributed to 14 shared questions. For example, I asked whether a manager could edit another manager’s customer. The answer informed my access check in `TC_Edit_Customer_Form_002`.
+- **Peer review.** I was the assigned reviewer for 37 test cases covering Delete Customer and Delete Account. The team workbook records feedback on expected results, test data and requirement references.
+
+| Project file | Where to look |
+| --- | --- |
+| [Phase 1 team test plan](./team/Team_2_Test_Plan.pdf) | Feature ownership and peer review assignments, adapted from the team plan. See Group B. |
+| [Team test cases and reviews](./team/Team_2_TestCases_Reviews.xlsx?raw=1) | Open **Testcases** and filter the case ID by `TC_DeleteCustomer_` or `TC_DeleteAccount_`. Column N contains review comments. |
+| [Answered SIQs](./team/Team_2_SIQs_Answered.xlsx?raw=1) | Filter **Raised by** for entries containing Abdallah Hamada. |
+| [Software requirements](./requirements/Guru99_SRS.pdf) and [mockups](./requirements/Guru99_Mockups.pdf) | Reference documents for the team’s test design. |
+
+The team workbook captures the review stage. The results below come from my [final Edit Customer workbook](./Abdallah_Guru99_EditCustomer.xlsx?raw=1) and cover my feature only.
 
 ## Results
 
